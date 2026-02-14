@@ -27,7 +27,7 @@ public class CursoFrontController {
 
     @GetMapping("/lista")
     public String listar(Model model) {
-        Cursos[] cursos = restTemplate.getForObject(API_URL, Cursos[].class);
+        Cursos[] cursos = restT emplate.getForObject(API_URL, Cursos[].class);
         model.addAttribute("cursos", cursos);
         return "cursos-web/lista";
     }
